@@ -15,7 +15,7 @@ name = "automix_dsp"
 cbindgen = "0.27"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 proptest = "1"
 
 [profile.release]
